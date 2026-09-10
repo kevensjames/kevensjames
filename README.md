@@ -10,7 +10,7 @@ I turn fragmented operational data into inspectable decision systems: pipelines,
 
 **strategy → data engineering → software → evidence → iteration**
 
-[Explore the flagship](https://github.com/kevensjames/wheellsverse-bots) · [Read the architecture](https://github.com/kevensjames/wheellsverse-bots/blob/main/narai/ARCHITECTURE.md) · [Follow the work](https://github.com/kevensjames)
+[Run SignalProof](https://github.com/kevensjames/signalproof) · [Explore the platform](https://github.com/kevensjames/wheellsverse-bots) · [Follow the work](https://github.com/kevensjames)
 
 ---
 
@@ -20,7 +20,13 @@ Complex data matters only when it changes a decision. I founded **WheellsVerse**
 
 **Open-source north star:** build work worthy of 100,000 stars by earning real adoption, contributors, and trust.
 
-## 02 / Flagship system
+## 02 / Flagship systems
+
+### [SignalProof — CSV contract guard](https://github.com/kevensjames/signalproof)
+
+A zero-runtime-dependency Python CLI that creates deterministic, value-free CSV baselines and fails CI on schema, type, or null-rate drift.
+
+**Inspect:** [profiler and comparison engine](https://github.com/kevensjames/signalproof/blob/main/src/signalproof/core.py) → [CLI contract](https://github.com/kevensjames/signalproof/blob/main/src/signalproof/cli.py) → [tests](https://github.com/kevensjames/signalproof/blob/main/tests/test_signalproof.py) → [CI](https://github.com/kevensjames/signalproof/blob/main/.github/workflows/ci.yml)
 
 ### [WheellsVerse automation runtime](https://github.com/kevensjames/wheellsverse-bots)
 
@@ -42,13 +48,14 @@ An authenticated FastAPI assistant connecting model routing, retrieval, memory r
 
 ## 03 / Evidence
 
-The public repository exposes three inspectable chains:
+The public repositories expose four inspectable chains:
 
+- **Data quality:** CSV → deterministic baseline → drift findings → CI exit code
 - **Runtime:** base behavior → orchestration → scheduling → pipelines
 - **Data product:** ingestion → indicators → decision rules → client
 - **Verification:** [tests](https://github.com/kevensjames/wheellsverse-bots/tree/main/tests) → [stage verifier](https://github.com/kevensjames/wheellsverse-bots/blob/main/deploy/verify_stage.sh) → [evidence rules](https://github.com/kevensjames/wheellsverse-bots/blob/main/HONESTY.md)
 
-These links describe public source code at commit [`e8a1a45`](https://github.com/kevensjames/wheellsverse-bots/tree/e8a1a45536ade62b71c565ec6feb9fda8a486123). They do not claim deployment status, uptime, model accuracy, investment returns, or commercial results.
+The evidence points to SignalProof [`v0.1.0`](https://github.com/kevensjames/signalproof/tree/v0.1.0) and WheellsVerse commit [`e8a1a45`](https://github.com/kevensjames/wheellsverse-bots/tree/e8a1a45536ade62b71c565ec6feb9fda8a486123). It does not claim deployment status, uptime, model accuracy, investment returns, or commercial results.
 
 ## 04 / Founder’s operating principles
 
@@ -68,6 +75,6 @@ These links describe public source code at commit [`e8a1a45`](https://github.com
 
 I’m interested in serious collaboration around data products, applied AI, automation infrastructure, and operator tools.
 
-[Inspect the code](https://github.com/kevensjames/wheellsverse-bots) · [Open an issue](https://github.com/kevensjames/wheellsverse-bots/issues) · [Follow on GitHub](https://github.com/kevensjames)
+[Try SignalProof](https://github.com/kevensjames/signalproof) · [Open an issue](https://github.com/kevensjames/signalproof/issues) · [Explore WheellsVerse](https://github.com/kevensjames/wheellsverse-bots)
 
 If the system helps your work, star the repository so more builders can find it.
