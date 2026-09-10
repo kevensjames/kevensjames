@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 760 820">
-  <title id="title">Building systems from signal to action</title>
-  <desc id="desc">Jhon Wheeler's operating loop: direction, data, software, analysis, and iteration.</desc>
+  <title id="title">Jhon Wheeler — Founder and CEO building data and AI systems</title>
+  <desc id="desc">The WheellsVerse operating loop connects strategy, data engineering, software, analysis, and iteration from signal to action.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="currentColor" stroke-opacity="0.06"/>
@@ -16,28 +16,29 @@
   <rect width="760" height="820" rx="22" fill="url(#grid)"/>
   <rect x="16" y="16" width="728" height="788" rx="14" fill="none" class="line" stroke-width="2"/>
 
-  <text x="42" y="62" class="muted" font-size="28" font-weight="700">JHON WHEELER // WHEELLSVERSE</text>
+  <text x="42" y="55" class="muted" font-size="26" font-weight="700">JHON WHEELER // FOUNDER &amp; CEO</text>
+  <text x="42" y="89" class="accent" font-size="26" font-weight="800">WHEELLSVERSE // DATA + AI SYSTEMS</text>
 
-  <text x="40" y="154" class="ink" font-size="58" font-weight="900" letter-spacing="-3">BUILDING SYSTEMS</text>
-  <text x="40" y="222" class="ink" font-size="58" font-weight="900" letter-spacing="-3">FROM SIGNAL</text>
-  <text x="40" y="290" class="accent" font-size="58" font-weight="900" letter-spacing="-3">TO ACTION</text>
+  <text x="40" y="160" class="ink" font-size="58" font-weight="900" letter-spacing="-3">BUILDING SYSTEMS</text>
+  <text x="40" y="228" class="ink" font-size="58" font-weight="900" letter-spacing="-3">FROM SIGNAL</text>
+  <text x="40" y="296" class="accent" font-size="58" font-weight="900" letter-spacing="-3">TO ACTION</text>
 
-  <text x="42" y="344" class="muted" font-size="27" font-weight="700">AI AUTOMATION + DATA PRODUCTS</text>
-  <line x1="42" y1="385" x2="718" y2="385" class="line" stroke-width="2"/>
-  <text x="42" y="430" class="accent" font-size="28" font-weight="800">OPERATING LOOP</text>
+  <text x="42" y="350" class="muted" font-size="27" font-weight="700">DATA ENGINEERING + DECISION SCIENCE</text>
+  <line x1="42" y1="390" x2="718" y2="390" class="line" stroke-width="2"/>
+  <text x="42" y="434" class="accent" font-size="28" font-weight="800">FOUNDER'S OPERATING LOOP</text>
 
   <g font-size="28" font-weight="800">
     <g transform="translate(42 456)">
       <rect class="card" width="676" height="58" rx="8" stroke-width="2"/>
       <rect class="rail" width="8" height="58" rx="4"/>
       <text x="28" y="38" class="accent">01</text>
-      <text x="86" y="38" class="ink">DIRECTION — DEFINE OUTCOME</text>
+      <text x="86" y="38" class="ink">STRATEGY — SET OUTCOME</text>
     </g>
     <g transform="translate(42 524)">
       <rect class="card" width="676" height="58" rx="8" stroke-width="2"/>
       <rect class="rail" width="8" height="58" rx="4"/>
       <text x="28" y="38" class="accent">02</text>
-      <text x="86" y="38" class="ink">DATA — CREATE SIGNAL</text>
+      <text x="86" y="38" class="ink">DATA — ENGINEER SIGNAL</text>
     </g>
     <g transform="translate(42 592)">
       <rect class="card" width="676" height="58" rx="8" stroke-width="2"/>
