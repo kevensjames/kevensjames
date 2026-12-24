@@ -1,80 +1,59 @@
-<p align="center">
-  <img src="./assets/profile-system.svg" alt="Jhon Wheeler, Founder and CEO of WheellsVerse, building data and AI systems from signal to action." width="100%">
-</p>
-
 # Jhon Wheeler
 
-<p><strong>Founder &amp; CEO, WheellsVerse · Data &amp; AI Systems Engineer</strong></p>
+**Founder and CEO, WheellsVerse**
 
-I turn fragmented operational data into inspectable decision systems: pipelines, APIs, automation runtimes, analytics, and applied AI.
+I build data products, automation and AI tools. Most of my work is in Python.
 
-**strategy → data engineering → software → evidence → iteration**
+Some projects are live. Others are still being built. I say which is which.
 
-[Run SignalProof](https://github.com/kevensjames/signalproof) · [Explore the platform](https://github.com/kevensjames/wheellsverse-bots) · [Follow the work](https://github.com/kevensjames)
+## Live
 
----
+### [Groundbell](https://groundbell.com)
 
-## 01 / Mission
+Building permit lists for contractors and insurance agents around Taunton, Massachusetts. Groundbell reads new town permits and ranks each one A, B or C for your trade. Each permit comes with one line on why it is worth a call. It uses public records only.
 
-Complex data matters only when it changes a decision. I founded **WheellsVerse** to make the path from source to signal to action observable, testable, and useful to the people operating it.
+The code is private. The site shows a sample list.
 
-**Open-source north star:** build work worthy of 100,000 stars by earning real adoption, contributors, and trust.
+### [SignalProof](https://github.com/kevensjames/signalproof)
 
-## 02 / Flagship systems
+A free Python tool that catches changes in CSV files before they break your reports. It learns what a good file looks like. Then it stops your build when columns, data types or blank values change. It does not store the values in your file.
 
-### [SignalProof — CSV contract guard](https://github.com/kevensjames/signalproof)
+Open source, MIT license. This is an early release.
 
-A zero-runtime-dependency Python CLI that creates deterministic, value-free CSV baselines and fails CI on schema, type, or null-rate drift.
+## In progress
 
-**Inspect:** [profiler and comparison engine](https://github.com/kevensjames/signalproof/blob/main/src/signalproof/core.py) → [CLI contract](https://github.com/kevensjames/signalproof/blob/main/src/signalproof/cli.py) → [tests](https://github.com/kevensjames/signalproof/blob/main/tests/test_signalproof.py) → [CI](https://github.com/kevensjames/signalproof/blob/main/.github/workflows/ci.yml)
+### [WheellsVerse bots](https://github.com/kevensjames/wheellsverse-bots)
 
-### [WheellsVerse automation runtime](https://github.com/kevensjames/wheellsverse-bots)
+One Python system that finds, schedules and runs automation bots for marketing, sales, writing and support. Bots can run in a chain, and each one passes its result to the next. Some bots are further along than others.
 
-A shared Python foundation for module discovery, bot lifecycle management, scheduling, execution guards, and composable pipelines.
+Read the code: [base bot](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/base_bot.py), [scheduler](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/scheduler.py), [pipelines](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/pipeline.py).
 
-**Inspect:** [`BaseBot`](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/base_bot.py) → [orchestrator](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/orchestrator.py) → [scheduler](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/scheduler.py) → [pipeline](https://github.com/kevensjames/wheellsverse-bots/blob/main/core/pipeline.py)
+The same repository has a [market data service](https://github.com/kevensjames/wheellsverse-bots/blob/main/backend/app/services/market_data.py). It loads price history into PostgreSQL and calculates common [indicators](https://github.com/kevensjames/wheellsverse-bots/blob/main/backend/app/ml/indicators.py). It is not investment advice.
 
-### [Market-data decision system](https://github.com/kevensjames/wheellsverse-bots/tree/main/backend)
+### [KAI](https://github.com/kevensjames/wheellsverse-bots/tree/main/backend/app/services/nai_brain)
 
-A FastAPI and PostgreSQL data path that ingests OHLCV data, calculates RSI, MACD, and SMA indicators, applies explicit signal rules, and serves a React and TypeScript client.
+An AI assistant that keeps a memory between chats and can use tools like web search and Notion. KAI is still in development. It started under the name NarAI, so some folders keep the old name.
 
-**Inspect:** [ingestion](https://github.com/kevensjames/wheellsverse-bots/blob/main/backend/app/services/market_data.py) → [indicators](https://github.com/kevensjames/wheellsverse-bots/blob/main/backend/app/ml/indicators.py) → [signal logic](https://github.com/kevensjames/wheellsverse-bots/blob/main/backend/app/ml/predictor.py) → [client](https://github.com/kevensjames/wheellsverse-bots/tree/main/trade-app)
+### MySol
 
-### [NarAI assistant](https://github.com/kevensjames/wheellsverse-bots/tree/main/narai)
+A savings circle app. A group pays in the same amount each month, and one member gets the pool each time. MySol is in limited beta. The code is private.
 
-An authenticated FastAPI assistant connecting model routing, retrieval, memory recall, skill context, and streamed responses in one request path.
+## Tools I use
 
-**Inspect:** [chat path](https://github.com/kevensjames/wheellsverse-bots/blob/main/narai/api/routes/chat.py) → [memory path](https://github.com/kevensjames/wheellsverse-bots/blob/main/narai/api/routes/memory.py) → [architecture](https://github.com/kevensjames/wheellsverse-bots/blob/main/narai/ARCHITECTURE.md)
+Python, FastAPI, PostgreSQL, SQLAlchemy, pandas, React, TypeScript and Docker.
 
-## 03 / Evidence
+## How I work
 
-The public repositories expose four inspectable chains:
+<img src="./assets/profile-system.svg" alt="How I work: strategy, data, software, analysis, then improve" width="360">
 
-- **Data quality:** CSV → deterministic baseline → drift findings → CI exit code
-- **Runtime:** base behavior → orchestration → scheduling → pipelines
-- **Data product:** ingestion → indicators → decision rules → client
-- **Verification:** [tests](https://github.com/kevensjames/wheellsverse-bots/tree/main/tests) → [stage verifier](https://github.com/kevensjames/wheellsverse-bots/blob/main/deploy/verify_stage.sh) → [evidence rules](https://github.com/kevensjames/wheellsverse-bots/blob/main/HONESTY.md)
+- Start with the decision the data should help you make.
+- Keep a clear path from the source to the result.
+- Say plainly what is not known yet.
 
-The evidence points to SignalProof [`v0.1.0`](https://github.com/kevensjames/signalproof/tree/v0.1.0) and WheellsVerse commit [`e8a1a45`](https://github.com/kevensjames/wheellsverse-bots/tree/e8a1a45536ade62b71c565ec6feb9fda8a486123). It does not claim deployment status, uptime, model accuracy, investment returns, or commercial results.
+## Work with me
 
-## 04 / Founder’s operating principles
+<img src="./assets/profile-mascot.png" alt="WheellsVerse robot" width="120" align="right">
 
-- Choose the decision before the model.
-- Preserve lineage from source to output.
-- Put shared safeguards in shared code.
-- Treat analytics as a feedback loop.
-- State assumptions and uncertainty plainly.
+I am open to work on data products, automation and AI tools.
 
-**Core tools:** Python · FastAPI · PostgreSQL · SQLAlchemy · pandas · React · TypeScript · Docker
-
-## 05 / Build with me
-
-<p align="center">
-  <img src="./assets/profile-mascot.png" alt="WheellsVerse data-systems operator." width="180">
-</p>
-
-I’m interested in serious collaboration around data products, applied AI, automation infrastructure, and operator tools.
-
-[Try SignalProof](https://github.com/kevensjames/signalproof) · [Open an issue](https://github.com/kevensjames/signalproof/issues) · [Explore WheellsVerse](https://github.com/kevensjames/wheellsverse-bots)
-
-If the system helps your work, star the repository so more builders can find it.
+[Open an issue](https://github.com/kevensjames/signalproof/issues) and tell me what you need. Issues are public, so please leave out private details.
